@@ -1,36 +1,22 @@
 # Thameur Fehri
 
-## About
+### Integrator | Google Cloud (GCP) · GitLab CI/CD · Docker
 
-I am an **Integrator** who connects technologies, services, and teams to turn complex requirements into reliable, maintainable solutions.
+I connect services, systems, and delivery workflows to help turn technical requirements into reliable integrations.
 
-## Integration Expertise
+## What I Do
 
-- API integration and system interoperability
-- Third-party platform and service integration
-- Data exchange and transformation
-- Workflow and process automation
-- Environment configuration and deployment support
-- Technical troubleshooting and end-to-end validation
+- Connect APIs and services across systems
+- Support data exchange and workflow automation
+- Troubleshoot integration issues and validate end-to-end flows
+- Help deliver changes through CI/CD and containerized environments
 
-## Typical Workflow
+## Technologies
 
-1. **Understand** the business need and technical constraints.
-2. **Assess** systems, interfaces, data formats, and dependencies.
-3. **Design** a clear integration flow and error-handling strategy.
-4. **Implement** secure, documented, and maintainable connections.
-5. **Test** components and complete workflows across environments.
-6. **Deliver** monitoring guidance and operational documentation.
+![Google Cloud](https://img.shields.io/badge/Google%20Cloud-GCP-4285F4?logo=googlecloud&logoColor=white)
+![GitLab CI/CD](https://img.shields.io/badge/GitLab-CI%2FCD-FC6D26?logo=gitlab&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
 
-## Engineering Principles
+## How I Work
 
-- Simple and well-documented solutions
-- Secure handling of credentials and sensitive data
-- Consistent validation and clear error reporting
-- Traceable changes and repeatable deployments
-- Robust retries, timeouts, and failure recovery
-- Collaboration across technical and functional teams
-
-## Technology Areas
-
-API and backend services, databases, automation tools, CI/CD, cloud platforms, and containerized environments.
+I focus on understanding requirements, designing clear integration flows, testing across systems, and documenting solutions so they are easier to operate and maintain.
