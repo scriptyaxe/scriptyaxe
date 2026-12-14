@@ -1,58 +1,65 @@
+<!-- Profile README -->
+
+<div align="center">
+
 # Thameur Fehri
 
-### Integrator | DevOps & Cloud
+**Integrator | DevOps & Cloud**
 
-I connect services, systems, and delivery workflows to help turn technical requirements into reliable integrations.
+[![Location](https://img.shields.io/badge/Tunisia-Route%20de%20l'UMA-2563EB?style=for-the-badge&logo=googlemaps&logoColor=white)](https://www.google.com/maps/search/?api=1&query=Route+de+l%27UMA,+Tunisia)
+[![GitHub](https://img.shields.io/badge/GitHub-scriptyaxe-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/scriptyaxe)
 
-## What I Do
+I connect systems, APIs, and delivery workflows to turn technical requirements into reliable integrations.
 
-- Connect APIs and services across systems
-- Support data exchange and workflow automation
-- Troubleshoot integration issues and validate end-to-end flows
-- Help deliver changes through CI/CD and containerized environments
+</div>
 
-## Useful Skills for a DevOps Integrator
+## About
 
-These are role-relevant capability areas; the tool examples below are not claims of hands-on experience.
+I work at the intersection of **integration, DevOps, and cloud delivery**. I enjoy tracing end-to-end flows, removing friction between services, and documenting solutions that are easier to operate and maintain.
 
-- **Integration:** API design and consumption, service-to-service communication, data mapping, and event-driven workflows
-- **Delivery:** CI/CD pipelines, build and release automation, version control, and GitOps practices
-- **Cloud and infrastructure:** cloud foundations, access control, networking, Infrastructure as Code, and configuration management
-- **Containers:** image builds, container operations, orchestration, and deployment patterns
-- **Reliability:** monitoring, logging, tracing, alerting, troubleshooting, and incident response
-- **Security:** least-privilege access, secrets management, and dependency and container image scanning
-- **Automation:** scripting, repeatable operations, clear documentation, and cross-team collaboration
+- Design and consume APIs across distributed systems
+- Build repeatable CI/CD and containerized delivery workflows
+- Validate service-to-service communication and data exchanges
+- Troubleshoot integrations and improve operational reliability
 
-## Tools & Technologies
+## Core Focus
 
-**Tools I use:**
+| Integration | Delivery | Operations |
+|:---:|:---:|:---:|
+| APIs and service communication | CI/CD pipelines | Monitoring and logging |
+| Data mapping | GitOps practices | Incident troubleshooting |
+| Event-driven workflows | Infrastructure automation | Security and secrets |
 
-![Google Cloud](https://img.shields.io/badge/Google%20Cloud-GCP-4285F4?logo=googlecloud&logoColor=white)
-![GitLab CI/CD](https://img.shields.io/badge/GitLab-CI%2FCD-FC6D26?logo=gitlab&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
+## Toolbox
 
-**Other common DevOps/integration tools — examples only:** These badges are not claims of hands-on experience or a confirmed list of Renault's internal tools.
+**Hands-on tools**
 
-**Cloud and delivery:**
-![AWS](https://img.shields.io/badge/AWS-232F3E?logo=amazonaws&logoColor=white)
-![Azure](https://img.shields.io/badge/Azure-0078D4?logo=microsoftazure&logoColor=white)
-![Jenkins](https://img.shields.io/badge/Jenkins-D24939?logo=jenkins&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?logo=githubactions&logoColor=white)
-![Argo CD](https://img.shields.io/badge/Argo%20CD-EF7B4D?logo=argo&logoColor=white)
+![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
+![GitLab CI/CD](https://img.shields.io/badge/GitLab_CI/CD-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 
-**Containers and infrastructure:**
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?logo=kubernetes&logoColor=white)
-![Helm](https://img.shields.io/badge/Helm-0F1689?logo=helm&logoColor=white)
-![Terraform](https://img.shields.io/badge/Terraform-844FBA?logo=terraform&logoColor=white)
-![Ansible](https://img.shields.io/badge/Ansible-EE0000?logo=ansible&logoColor=white)
+**Familiar ecosystems**
 
-**Observability, integration, and security:**
-![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?logo=prometheus&logoColor=white)
-![Grafana](https://img.shields.io/badge/Grafana-F46800?logo=grafana&logoColor=white)
-![Apache Kafka](https://img.shields.io/badge/Apache%20Kafka-231F20?logo=apachekafka&logoColor=white)
-![SonarQube](https://img.shields.io/badge/SonarQube-4E9BCD?logo=sonarqube&logoColor=white)
-![HashiCorp Vault](https://img.shields.io/badge/HashiCorp%20Vault-000000?logo=vault&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
+![Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
+![Terraform](https://img.shields.io/badge/Terraform-844FBA?style=for-the-badge&logo=terraform&logoColor=white)
+![Grafana](https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white)
+![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white)
 
 ## How I Work
 
-I focus on understanding requirements, designing clear integration flows, testing across systems, and documenting solutions so they are easier to operate and maintain.
+I focus on **clear requirements, understandable architectures, and reliable execution**:
+
+1. Understand the systems and constraints
+2. Design clear integration flows
+3. Automate and test end to end
+4. Document for maintainability
+5. Improve observability and operations
+
+<div align="center">
+
+![GitHub Streak](https://streak-stats.demolab.com?user=scriptyaxe&theme=transparent&hide_border=true)
+
+</div>
