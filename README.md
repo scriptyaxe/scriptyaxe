@@ -31,17 +31,27 @@ These are role-relevant capability areas; the tool examples below are not claims
 ![GitLab CI/CD](https://img.shields.io/badge/GitLab-CI%2FCD-FC6D26?logo=gitlab&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
 
-**Other common DevOps/integration tools (examples only):** These are not claims of hands-on experience or a confirmed list of Renault's internal tools.
+**Other common DevOps/integration tools — examples only:** These badges are not claims of hands-on experience or a confirmed list of Renault's internal tools.
 
-- **Cloud:** AWS, Microsoft Azure
-- **Integration and messaging:** REST, GraphQL, Kafka, RabbitMQ
-- **Source control, CI/CD, and GitOps:** Git, Jenkins, GitHub Actions, Argo CD
-- **Containers and orchestration:** Kubernetes, Helm
-- **Infrastructure as code and configuration:** Terraform, OpenTofu, Ansible, Packer
-- **Observability:** Prometheus, Grafana, OpenTelemetry, ELK/OpenSearch
-- **Quality and security:** SonarQube, Trivy, Snyk
-- **Artifacts and secrets:** Nexus Repository, Harbor, Artifact Registry, HashiCorp Vault
-- **Automation:** Bash, Python
+**Cloud and delivery:**
+![AWS](https://img.shields.io/badge/AWS-232F3E?logo=amazonaws&logoColor=white)
+![Azure](https://img.shields.io/badge/Azure-0078D4?logo=microsoftazure&logoColor=white)
+![Jenkins](https://img.shields.io/badge/Jenkins-D24939?logo=jenkins&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?logo=githubactions&logoColor=white)
+![Argo CD](https://img.shields.io/badge/Argo%20CD-EF7B4D?logo=argo&logoColor=white)
+
+**Containers and infrastructure:**
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?logo=kubernetes&logoColor=white)
+![Helm](https://img.shields.io/badge/Helm-0F1689?logo=helm&logoColor=white)
+![Terraform](https://img.shields.io/badge/Terraform-844FBA?logo=terraform&logoColor=white)
+![Ansible](https://img.shields.io/badge/Ansible-EE0000?logo=ansible&logoColor=white)
+
+**Observability, integration, and security:**
+![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?logo=prometheus&logoColor=white)
+![Grafana](https://img.shields.io/badge/Grafana-F46800?logo=grafana&logoColor=white)
+![Apache Kafka](https://img.shields.io/badge/Apache%20Kafka-231F20?logo=apachekafka&logoColor=white)
+![SonarQube](https://img.shields.io/badge/SonarQube-4E9BCD?logo=sonarqube&logoColor=white)
+![HashiCorp Vault](https://img.shields.io/badge/HashiCorp%20Vault-000000?logo=vault&logoColor=white)
 
 ## How I Work
 
