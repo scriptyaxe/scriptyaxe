@@ -11,6 +11,18 @@ I connect services, systems, and delivery workflows to help turn technical requi
 - Troubleshoot integration issues and validate end-to-end flows
 - Help deliver changes through CI/CD and containerized environments
 
+## Useful Skills for a DevOps Integrator
+
+These are role-relevant capability areas; the tool examples below are not claims of hands-on experience.
+
+- **Integration:** API design and consumption, service-to-service communication, data mapping, and event-driven workflows
+- **Delivery:** CI/CD pipelines, build and release automation, version control, and GitOps practices
+- **Cloud and infrastructure:** cloud foundations, access control, networking, Infrastructure as Code, and configuration management
+- **Containers:** image builds, container operations, orchestration, and deployment patterns
+- **Reliability:** monitoring, logging, tracing, alerting, troubleshooting, and incident response
+- **Security:** least-privilege access, secrets management, and dependency and container image scanning
+- **Automation:** scripting, repeatable operations, clear documentation, and cross-team collaboration
+
 ## Tools I Use
 
 ![Google Cloud](https://img.shields.io/badge/Google%20Cloud-GCP-4285F4?logo=googlecloud&logoColor=white)
@@ -22,12 +34,13 @@ I connect services, systems, and delivery workflows to help turn technical requi
 These are examples of tools used in DevOps and integration roles. They are not a claim of hands-on experience or a confirmed list of Renault's internal tools.
 
 - **Cloud:** AWS, Microsoft Azure
-- **CI/CD:** Jenkins, GitHub Actions
+- **Integration and messaging:** REST, GraphQL, Kafka, RabbitMQ
+- **CI/CD and GitOps:** Jenkins, GitHub Actions, Argo CD
 - **Containers and orchestration:** Kubernetes, Helm
-- **Infrastructure as code and configuration:** Terraform, Ansible
+- **Infrastructure as code and configuration:** Terraform, OpenTofu, Ansible
 - **Observability:** Prometheus, Grafana, OpenTelemetry, ELK/OpenSearch
 - **Quality and security:** SonarQube, Trivy, Snyk
-- **Artifacts and secrets:** Nexus Repository, Harbor, HashiCorp Vault
+- **Artifacts and secrets:** Nexus Repository, Harbor, Artifact Registry, HashiCorp Vault
 - **Automation:** Bash, Python
 
 ## How I Work
