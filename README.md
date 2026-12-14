@@ -23,21 +23,21 @@ These are role-relevant capability areas; the tool examples below are not claims
 - **Security:** least-privilege access, secrets management, and dependency and container image scanning
 - **Automation:** scripting, repeatable operations, clear documentation, and cross-team collaboration
 
-## Tools I Use
+## Tools & Technologies
+
+**Tools I use:**
 
 ![Google Cloud](https://img.shields.io/badge/Google%20Cloud-GCP-4285F4?logo=googlecloud&logoColor=white)
 ![GitLab CI/CD](https://img.shields.io/badge/GitLab-CI%2FCD-FC6D26?logo=gitlab&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
 
-## Broader DevOps Toolkit — Examples
-
-These are examples of tools used in DevOps and integration roles. They are not a claim of hands-on experience or a confirmed list of Renault's internal tools.
+**Other common DevOps/integration tools (examples only):** These are not claims of hands-on experience or a confirmed list of Renault's internal tools.
 
 - **Cloud:** AWS, Microsoft Azure
 - **Integration and messaging:** REST, GraphQL, Kafka, RabbitMQ
-- **CI/CD and GitOps:** Jenkins, GitHub Actions, Argo CD
+- **Source control, CI/CD, and GitOps:** Git, Jenkins, GitHub Actions, Argo CD
 - **Containers and orchestration:** Kubernetes, Helm
-- **Infrastructure as code and configuration:** Terraform, OpenTofu, Ansible
+- **Infrastructure as code and configuration:** Terraform, OpenTofu, Ansible, Packer
 - **Observability:** Prometheus, Grafana, OpenTelemetry, ELK/OpenSearch
 - **Quality and security:** SonarQube, Trivy, Snyk
 - **Artifacts and secrets:** Nexus Repository, Harbor, Artifact Registry, HashiCorp Vault
